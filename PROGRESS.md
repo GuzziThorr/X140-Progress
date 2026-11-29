@@ -26,7 +26,7 @@ This file is updated once a day. Newest day first. Everything in it is safe to q
 - Engine out, in the sim: for the first time the whole engine-out rule was flown from start to finish in one sim flight. One jet was shut down in cruise. The X140 flew on with the other, circled to burn off fuel, then landed on one jet with a soft, upright touchdown. On one jet it cannot brake level into a hover, so it trades its speed for height in a steep climbing pull-up and then comes straight down, setting down where it stops. It took three attempts in the sim: a model of the aircraft's sideways motion found the cause of the failures, and the cure was to let the working jet's nozzle steady the yaw through the pull-up (calm-air sim results, not real flights; windy cases are still to fly).
 - CFD: the campaign has moved to a finer mesh that resolves the thin layer of air right next to the skin. Four cases at different nose-up angles in wing flight are finished and accepted, each with several million cells, and a first quick look at a very steep angle is in as a design check.
 - In progress, CFD: the next, steeper case is solving now. The accepted cases will be used to re-fit the lift and drag in the flight model.
-- Sim viewer: sim flights are flown in the cloud at all hours. The good ones now replay by themselves in a 3D viewer, one after the other, so none of them plays to an empty room.
+- Sim viewer: sim flights are flown in the cloud at all hours. The good ones now replay by themselves in a 3D viewer, one after the other, so none of them plays to an empty room. Three frames from the replay of a gusty-wind flight are in the Media list: the take-off lean, the landing pull-up, and a moment before touchdown.
 
 **What's next**
 - Cut more hover time out of gusty landings. The next fix is for the slowest kind, where the X140 runs slightly past the pad and has to come back to it.
@@ -40,11 +40,15 @@ This file is updated once a day. Newest day first. Everything in it is safe to q
 - "Engine out in cruise, in the sim: the X140 flew on with one jet, burned off fuel, then landed on one. It took three tries to get there."
 - "Crosswind landing: the X140 now sets up slightly upwind before it slows down, so the wind carries it onto the pad instead of past it (sim)."
 - "Four CFD cases on a finer mesh, several million cells each, all accepted. Next: re-fit the flight model from them."
+- "One moment before touchdown in a gusty-wind sim landing: the X140 standing nose-up over the pad on its jets and rotors. Our sim flights now replay in 3D."
 
 **Media**
 - Chart: One X140 flight in the sim, seen from the side: the take-off from the pad until it flies on its wing, and the landing with its pull-up and touchdown. Calm air, sim result (https://raw.githubusercontent.com/GuzziThorr/X140-Progress/main/media/2026-11-29/sim-take-off-and-landing-side-view.jpg)
 - Chart: The engine-out landing in the sim, seen from the side: with one jet shut down the X140 trades its speed for height in a steep pull-up, then comes straight down. Calm air, sim result (https://raw.githubusercontent.com/GuzziThorr/X140-Progress/main/media/2026-11-29/sim-engine-out-landing-side-view.jpg)
 - Screenshot: CFD on the finer mesh: pressure over the X140's skin in wing flight at a nose-up angle. Blue is suction, red is pressure (https://raw.githubusercontent.com/GuzziThorr/X140-Progress/main/media/2026-11-29/cfd-surface-pressure-nose-up.jpg)
+- Screenshot: A moment before touchdown in a gusty-wind sim landing: the X140 stands nose-up just above the pad on its jets and lift rotors. Frame from the 3D replay of a sim flight, read-outs blurred (https://raw.githubusercontent.com/GuzziThorr/X140-Progress/main/media/2026-11-29/sim-3d-before-touchdown.jpg)
+- Screenshot: The landing pull-up in the same sim flight: nose high and legs down, with the lift rotors running again as the X140 sheds its speed before the pad. Frame from the 3D replay, read-outs blurred (https://raw.githubusercontent.com/GuzziThorr/X140-Progress/main/media/2026-11-29/sim-3d-landing-pull-up.jpg)
+- Screenshot: The take-off lean in the same sim flight: moments after leaving the pad the X140 is already leaning forward and accelerating on its jets and lift rotors. Frame from the 3D replay, read-outs blurred (https://raw.githubusercontent.com/GuzziThorr/X140-Progress/main/media/2026-11-29/sim-3d-take-off-lean.jpg)
 
 ---
 
