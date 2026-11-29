@@ -9,7 +9,42 @@ This file is updated once a day. Newest day first. Everything in it is safe to q
 - If the newest day is quiet, pick something from "Story so far" that hasn't been posted yet.
 - Don't repeat a hook that has already been posted (see "Hooks used").
 - Don't invent numbers, dates or claims that aren't written here. Sim results are sim results, not flights.
-- If a day has a **Media** list, attach that photo or video to the post about it (download the linked file). Media is optional: a text-only post is fine.
+- If a day has a **Media** list, attach the picture or video that matches the story you picked (download the linked file). Each line says what it shows. Media is optional: a text-only post is fine.
+
+---
+
+## 29 Nov 2026
+
+**Milestones**
+- Less time in the hover: hovering on jets and rotors is the thirstiest part of any flight, so the X140 should spend as little time there as it can. In one day of sim work the time it spends hovering per flight, take-off and landing together, came down by about an eighth in calm air, with touchdowns just as soft (sim results, not real flights).
+- Flight simulation, take-off: the X140 now starts leaning forward almost as soon as it leaves the pad and brings its jets to full earlier in the lean. That took nearly a fifth off the hover part of the take-off (sim results).
+- Flight simulation, landing: the descent now begins while the aircraft is still slowing down over the pad, instead of stopping first and coming down afterwards, so it arrives over the pad low and already sinking. That is about a tenth less time in the landing hover in calm air (sim results).
+- Flight simulation, crosswinds: in the last seconds of its approach the X140 now sets itself up slightly upwind. When it then slows down and the wind pushes it sideways, it ends up over the pad instead of downwind of it. In a gusty crosswind that removed a wait of a couple of seconds over the pad (sim results).
+- Flight simulation, smoother rotors: when a gust made the pull-up climb, the lift rotors used to jump as the hover controller took over. They now come in with one small step. Rotor smoothness is one of our pass criteria.
+- Flight simulation, gusts: eleven gusty sim landings were compared with calm ones to find where the extra seconds go. Most of it is height still left when the stop over the pad ends. The first fix flew today: the X140 now comes down faster while it is still high and still slowing. It flew five times with no alarms and gained about half a second in the kind of gust it was aimed at, with calm-air landings unchanged (sim results).
+- Flight simulation, wind from every side: landings were flown in the sim with the wind from the side and from behind as well as on the nose. With a tailwind the X140 now brakes harder into the hover. Two more tip-overs after soft touchdowns in gusty crosswinds were traced and cured: the lift rotors now carry the last metres so the jets are no longer pushing at touchdown, and the lean the flight computer may ask for shrinks over the last metre. Dozens of sim landings since, no tip-overs.
+- Engine out, in the sim: for the first time the whole engine-out rule was flown from start to finish in one sim flight. One jet was shut down in cruise. The X140 flew on with the other, circled to burn off fuel, then landed on one jet with a soft, upright touchdown. On one jet it cannot brake level into a hover, so it trades its speed for height in a steep climbing pull-up and then comes straight down, setting down where it stops. It took three attempts in the sim: a model of the aircraft's sideways motion found the cause of the failures, and the cure was to let the working jet's nozzle steady the yaw through the pull-up (calm-air sim results, not real flights; windy cases are still to fly).
+- CFD: the campaign has moved to a finer mesh that resolves the thin layer of air right next to the skin. Four cases at different nose-up angles in wing flight are finished and accepted, each with several million cells, and a first quick look at a very steep angle is in as a design check.
+- In progress, CFD: the next, steeper case is solving now. The accepted cases will be used to re-fit the lift and drag in the flight model.
+- Sim viewer: sim flights are flown in the cloud at all hours. The good ones now replay by themselves in a 3D viewer, one after the other, so none of them plays to an empty room.
+
+**What's next**
+- Cut more hover time out of gusty landings. The next fix is for the slowest kind, where the X140 runs slightly past the pad and has to come back to it.
+- Re-fit the flight model's lift and drag from the accepted CFD cases, then check the landing against the new numbers in the sim.
+- Keep the steeper CFD cases solving, including legs-down cases for the take-off and landing.
+- Hover rig: finish the wiring layout and keep printing and fitting parts.
+
+**Tweet hooks**
+- "Hovering is the thirstiest part of a jet VTOL flight. In one day of sim work we cut the X140's hover time per flight by about an eighth."
+- "Lean forward sooner, come down sooner. Small changes at both ends of the flight, and less time in the hover (sim results)."
+- "Engine out in cruise, in the sim: the X140 flew on with one jet, burned off fuel, then landed on one. It took three tries to get there."
+- "Crosswind landing: the X140 now sets up slightly upwind before it slows down, so the wind carries it onto the pad instead of past it (sim)."
+- "Four CFD cases on a finer mesh, several million cells each, all accepted. Next: re-fit the flight model from them."
+
+**Media**
+- Chart: One X140 flight in the sim, seen from the side: the take-off from the pad until it flies on its wing, and the landing with its pull-up and touchdown. Calm air, sim result (https://raw.githubusercontent.com/GuzziThorr/X140-Progress/main/media/2026-11-29/sim-take-off-and-landing-side-view.jpg)
+- Chart: The engine-out landing in the sim, seen from the side: with one jet shut down the X140 trades its speed for height in a steep pull-up, then comes straight down. Calm air, sim result (https://raw.githubusercontent.com/GuzziThorr/X140-Progress/main/media/2026-11-29/sim-engine-out-landing-side-view.jpg)
+- Screenshot: CFD on the finer mesh: pressure over the X140's skin in wing flight at a nose-up angle. Blue is suction, red is pressure (https://raw.githubusercontent.com/GuzziThorr/X140-Progress/main/media/2026-11-29/cfd-surface-pressure-nose-up.jpg)
 
 ---
 
