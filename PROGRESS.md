@@ -13,6 +13,36 @@ This file is updated once a day. Newest day first. Everything in it is safe to q
 
 ---
 
+## 1 Dec 2026
+
+**Milestones**
+- Flight simulation, crosswinds: two sim landings were flown with the wind straight across the pad, one from each side, and both ended upright on the pad. With the wind from the right the X140 spent about a fifth less time in the hover than in the same wind a day earlier (sim results, not real flights).
+- Flight simulation, the slowest gusty landing: when a headwind gust peaks just as the X140 pulls up into the hover, it used to run slightly past the pad and walk back. It now hands over to the landing with the lean the wind actually needs, so it no longer overshoots the pad. That took about a tenth off the hover time per flight in that case (sim results).
+- Flight simulation, late hover hand-over: when the hover takes over a little late, the nose can briefly lean back past the brake's limit. The flight computer used to give up on the brake there and drift past the pad. Now it rides out a moment like that, and the landing hover in that case came down by about a quarter (sim results).
+- Flight simulation, the slow-down before landing: the nose is now flown by the X140's own pitch law, worked out from its aerodynamic tables, instead of the autopilot's generic wing-flight loop. We found the need the hard way: on a trial aerodynamic model the generic loop could not keep up and the aircraft flew into the ground short of the pad (in the sim, thankfully). With its own law the nose now follows almost exactly what is asked, on the main model as well.
+- Flight simulation, softer last metre: two kinds of touchdown that were just a little firm were traced and fixed. In four test landings (calm air, gusts, wind on the nose and a late hand-over) every touchdown met our softness bar, with hover times unchanged (sim results).
+- Testing the tests: every change to the flight code first passes a bench of automated checks, and the bench itself is tested by planting deliberate faults in the code. In the latest round twenty deliberate faults were planted and every one was caught.
+- CFD, a mesh check that mattered: a case with much finer cells along the wing's leading edge was solved and accepted. It gave noticeably more lift and less drag than the same case on the earlier mesh, so the earlier wing-flight cases are being re-solved on the finer leading edge before any of them goes into the flight model. Better to find that now than after a re-fit.
+- Sim viewer: two new frames from the 3D replay of a calm-air sim flight show the X140 on its wing, a first for our 3D frames: level cruise, and a banked turn back toward the pad (see Media).
+
+**What's next**
+- Steady the short stop over the pad after the landing pull-up, which still swings back and forth a little before it settles. That is the next piece of hover time to cut.
+- Fly the rest of the wind series in the sim: wind from behind, at an angle, and on the nose.
+- Re-fit the flight model's lift and drag once the CFD cases on the finer leading edge are in.
+
+**Tweet hooks**
+- "Wind straight across the pad, in the sim: the X140 landed upright on the pad, with about a fifth less hover time than in the same wind a day earlier."
+- "Testing the tests: we planted twenty deliberate faults in the X140's flight code. The bench caught every one."
+- "A finer CFD mesh along the wing's leading edge changed the answer. So we re-solve before we trust it. Check the mesh, then the numbers."
+- "On the wing at last, in the 3D replay of a sim flight: level cruise and a banked turn, rotors folded and legs tucked away."
+- "It flew into the ground short of the pad, in the sim, thankfully. Cause found: a generic autopilot loop. The X140 now flies its slow-down on its own pitch law."
+
+**Media**
+- Screenshot: Cruising on the wing in a sim flight: the X140 flies level on its two jets, with its lift rotors folded and its legs tucked away. Frame from the 3D replay, read-outs blurred (https://raw.githubusercontent.com/GuzziThorr/X140-Progress/main/media/2026-12-01/sim-3d-cruise-on-the-wing.jpg)
+- Screenshot: A banked turn on the wing in a sim flight: the X140 leans into the turn and shows the top of its wing as it heads back toward its pad, lift rotors folded and legs tucked away. Frame from the 3D replay, read-outs blurred (https://raw.githubusercontent.com/GuzziThorr/X140-Progress/main/media/2026-12-01/sim-3d-banked-turn.jpg)
+
+---
+
 ## 29 Nov 2026
 
 **Milestones**
