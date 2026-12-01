@@ -38,8 +38,8 @@ This file is updated once a day. Newest day first. Everything in it is safe to q
 - "It flew into the ground short of the pad, in the sim, thankfully. Cause found: a generic autopilot loop. The X140 now flies its slow-down on its own pitch law."
 
 **Media**
-- Screenshot: Cruising on the wing in a sim flight: the X140 flies level on its two jets, with its lift rotors folded and its legs tucked away. Frame from the 3D replay, read-outs blurred (https://raw.githubusercontent.com/GuzziThorr/X140-Progress/main/media/2026-12-01/sim-3d-cruise-on-the-wing.jpg)
-- Screenshot: A banked turn on the wing in a sim flight: the X140 leans into the turn and shows the top of its wing as it heads back toward its pad, lift rotors folded and legs tucked away. Frame from the 3D replay, read-outs blurred (https://raw.githubusercontent.com/GuzziThorr/X140-Progress/main/media/2026-12-01/sim-3d-banked-turn.jpg)
+- Screenshot: Cruising on the wing in a sim flight: the X140 flies level on its two jets, with its lift rotors folded and its legs tucked away. Full frame from the 3D replay with every read-out showing (https://raw.githubusercontent.com/GuzziThorr/X140-Progress/main/media/2026-12-01/sim-3d-cruise-on-the-wing-full.jpg)
+- Screenshot: A banked turn on the wing in a sim flight: the X140 leans into the turn and shows the top of its wing as it heads back toward its pad, lift rotors folded and legs tucked away. Full frame from the 3D replay with every read-out showing (https://raw.githubusercontent.com/GuzziThorr/X140-Progress/main/media/2026-12-01/sim-3d-banked-turn-full.jpg)
 
 ---
 
